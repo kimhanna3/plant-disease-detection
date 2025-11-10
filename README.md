@@ -1,4 +1,4 @@
-# Plant Disease Detection 🌿
+# Plant Disease Detection
 
 A computer vision application using transfer learning with ResNet50 to identify plant diseases from leaf images. Achieved 94% accuracy on validation set with FastAPI deployment for agricultural applications.
 
